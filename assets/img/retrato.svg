@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Ilustração editorial — retrato feminino sereno">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbeef1"/>
+      <stop offset="0.55" stop-color="#f2d8df"/>
+      <stop offset="1" stop-color="#e9c3cf"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.85"/>
+      <stop offset="0.6" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dccb"/>
+      <stop offset="1" stop-color="#ecbfa8"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2228"/>
+      <stop offset="1" stop-color="#211318"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a8506c"/>
+      <stop offset="1" stop-color="#7c3650"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+
+  <!-- fundo -->
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="330" fill="url(#halo)"/>
+
+  <!-- botânica decorativa -->
+  <g stroke="#a8506c" stroke-width="2.4" fill="none" opacity="0.5" stroke-linecap="round">
+    <path d="M120 880 C150 760 150 660 130 560"/>
+    <path d="M130 640 C95 612 80 580 78 545"/>
+    <path d="M133 700 C170 676 188 648 192 612"/>
+    <path d="M133 600 C100 575 90 545 90 512"/>
+  </g>
+  <g fill="#c97b93" opacity="0.45">
+    <ellipse cx="78" cy="540" rx="20" ry="9" transform="rotate(-32 78 540)"/>
+    <ellipse cx="192" cy="608" rx="20" ry="9" transform="rotate(28 192 608)"/>
+    <ellipse cx="90" cy="508" rx="18" ry="8" transform="rotate(-30 90 508)"/>
+  </g>
+  <g stroke="#a8506c" stroke-width="2.4" fill="none" opacity="0.45" stroke-linecap="round">
+    <path d="M690 880 C660 770 662 668 686 572"/>
+    <path d="M686 648 C720 622 735 590 736 556"/>
+    <path d="M683 706 C648 682 632 652 630 618"/>
+  </g>
+  <g fill="#c97b93" opacity="0.4">
+    <ellipse cx="736" cy="552" rx="20" ry="9" transform="rotate(30 736 552)"/>
+    <ellipse cx="630" cy="614" rx="20" ry="9" transform="rotate(-28 630 614)"/>
+  </g>
+
+  <!-- sombra do busto -->
+  <ellipse cx="400" cy="780" rx="240" ry="120" fill="#a8506c" opacity="0.18" filter="url(#soft)"/>
+
+  <!-- ombros / vestido -->
+  <path d="M232 1000 C232 820 300 720 400 720 C500 720 568 820 568 1000 Z" fill="url(#dress)"/>
+  <path d="M400 720 C360 760 360 800 400 840 C440 800 440 760 400 720 Z" fill="#fbeef1" opacity="0.85"/>
+
+  <!-- pescoço -->
+  <path d="M362 660 L362 740 C362 772 438 772 438 740 L438 660 Z" fill="url(#skin)"/>
+  <path d="M362 690 C385 715 415 715 438 690 L438 660 L362 660 Z" fill="#000" opacity="0.06"/>
+
+  <!-- cabelo (fundo) -->
+  <path d="M268 470 C250 330 320 220 400 220 C480 220 550 330 532 470
+           C548 560 520 660 480 700 C470 600 470 520 470 520
+           C470 520 460 600 452 660 C440 600 360 600 348 660
+           C340 520 330 520 330 520 C330 520 330 600 320 700
+           C280 660 252 560 268 470 Z" fill="url(#hair)"/>
+
+  <!-- rosto -->
+  <path d="M322 430 C322 350 356 300 400 300 C444 300 478 350 478 430
+           C478 510 444 560 400 560 C356 560 322 510 322 430 Z" fill="url(#skin)"/>
+
+  <!-- bochecha blush -->
+  <ellipse cx="352" cy="470" rx="20" ry="13" fill="#e89aaa" opacity="0.55"/>
+  <ellipse cx="448" cy="470" rx="20" ry="13" fill="#e89aaa" opacity="0.55"/>
+
+  <!-- sobrancelhas -->
+  <path d="M344 410 C360 400 380 402 392 410" stroke="#3a2228" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M408 410 C420 402 440 400 456 410" stroke="#3a2228" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- olhos (serenos, fechados) -->
+  <path d="M340 442 C355 454 378 454 392 444" stroke="#3a2228" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M408 444 C422 454 445 454 460 442" stroke="#3a2228" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M345 452 l-6 8 M387 452 l5 8" stroke="#3a2228" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M413 452 l-5 8 M455 452 l6 8" stroke="#3a2228" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+
+  <!-- nariz -->
+  <path d="M400 452 C396 478 392 492 388 498 C394 504 406 504 412 498" stroke="#d99f86" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- lábios -->
+  <path d="M378 522 C390 516 410 516 422 522 C414 534 386 534 378 522 Z" fill="#c25d77"/>
+  <path d="M378 522 C390 528 410 528 422 522" stroke="#a8506c" stroke-width="2" fill="none"/>
+
+  <!-- cabelo (frente, mechas) -->
+  <path d="M322 430 C300 380 320 300 360 268 C330 320 332 380 340 430 Z" fill="url(#hair)"/>
+  <path d="M478 430 C500 380 480 300 440 268 C470 320 468 380 460 430 Z" fill="url(#hair)"/>
+  <path d="M400 222 C360 234 332 270 330 320 C360 280 380 268 400 266
+           C420 268 440 280 470 320 C468 270 440 234 400 222 Z" fill="url(#hair)"/>
+
+  <!-- brinco delicado -->
+  <circle cx="326" cy="500" r="5" fill="#b78a6b"/>
+  <circle cx="474" cy="500" r="5" fill="#b78a6b"/>
+  <path d="M326 505 L326 522" stroke="#b78a6b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M474 505 L474 522" stroke="#b78a6b" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

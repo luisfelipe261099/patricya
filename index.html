@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Patrícya Assunção — Psicanálise Clínica & Neuropsicologia</title>
+<meta name="description" content="Patrícya Assunção · Psicóloga Clínica (CRP 08/22999). Psicanálise Clínica, Neuropsicologia e Avaliação Neuropsicológica para crianças, adultos e idosos. Um lugar longe da angústia." />
+
+<!-- Fonts: Fraunces (display serif), Hanken Grotesk (body), Pinyon Script (signature) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Hanken+Grotesk:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ░░ Grain + atmosphere ░░ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="atmosphere" aria-hidden="true">
+  <span class="orb orb--1"></span>
+  <span class="orb orb--2"></span>
+  <span class="orb orb--3"></span>
+</div>
+
+<!-- ░░ Header ░░ -->
+<header class="nav" id="nav">
+  <a href="#topo" class="nav__brand">
+    <span class="nav__script">Patrícya Assunção</span>
+    <span class="nav__crp">CRP 08/22999</span>
+  </a>
+  <nav class="nav__links" aria-label="Navegação principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#abordagens">Abordagens</a>
+    <a href="#avaliacao">Avaliação</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a href="#contato" class="nav__cta">Agendar</a>
+  <button class="nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ░░ Hero ░░ -->
+<main id="topo">
+  <section class="hero">
+    <!-- giant background divã -->
+    <svg class="hero__couch" viewBox="0 0 600 260" fill="none" aria-hidden="true">
+      <use href="#diva" />
+    </svg>
+
+    <div class="hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow reveal" data-delay="0">
+          <span class="eyebrow__dot"></span> Psicanálise · Neuropsicologia
+        </p>
+
+        <h1 class="hero__title">
+          <span class="line reveal" data-delay="1">Um lugar</span>
+          <span class="line reveal" data-delay="2"><em>longe</em> da</span>
+          <span class="line reveal" data-delay="3">angústia<span class="hero__amp">.</span></span>
+        </h1>
+
+        <p class="hero__lede reveal" data-delay="4">
+          Escuta cuidadosa e avaliação clínica para reencontrar o equilíbrio.
+          Atendimento de crianças, adultos e idosos com acolhimento e ciência.
+        </p>
+
+        <div class="hero__actions reveal" data-delay="5">
+          <a href="#contato" class="btn btn--solid">
+            Agende sua avaliação
+            <svg viewBox="0 0 24 24" class="btn__arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="https://www.instagram.com/psi_patricyaassuncao" target="_blank" rel="noopener" class="btn btn--ghost">
+            @psi_patricyaassuncao
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__portrait reveal" data-delay="3">
+        <div class="portrait">
+          <div class="portrait__frame">
+            <img src="assets/img/patricia.jpeg" alt="Patrícya Assunção, psicóloga clínica" class="portrait__img"
+                 onerror="this.onerror=null;this.src='assets/img/retrato.svg';" />
+          </div>
+          <span class="portrait__chip">
+            <svg viewBox="0 0 600 260" class="portrait__chip-icon" aria-hidden="true"><use href="#diva"/></svg>
+            CRP 08/22999
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo">
+      <span>rolar</span>
+      <span class="hero__scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- ░░ Marquee ░░ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Acolhimento</span><span class="marquee__sep">✦</span>
+      <span>Escuta</span><span class="marquee__sep">✦</span>
+      <span>Avaliação Neuropsicológica</span><span class="marquee__sep">✦</span>
+      <span>Psicanálise Clínica</span><span class="marquee__sep">✦</span>
+      <span>Acolhimento</span><span class="marquee__sep">✦</span>
+      <span>Escuta</span><span class="marquee__sep">✦</span>
+      <span>Avaliação Neuropsicológica</span><span class="marquee__sep">✦</span>
+      <span>Psicanálise Clínica</span><span class="marquee__sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ░░ Sobre ░░ -->
+  <section class="about" id="sobre">
+    <span class="section-num" data-reveal>01</span>
+    <div class="about__grid">
+      <h2 class="section-title" data-reveal>
+        Sobre <span class="pinyon">Patrícya</span>
+      </h2>
+      <div class="about__body">
+        <p class="lead" data-reveal>
+          Meu objetivo é levar aos pacientes um lugar longe da angústia e da sua dor.
+        </p>
+        <p data-reveal>
+          Atuo na interseção entre a <strong>psicanálise clínica</strong> — a escuta
+          profunda daquilo que insiste em se repetir — e a <strong>neuropsicologia</strong>,
+          que investiga com método como pensamos, lembramos e sentimos. Dessa união nasce um
+          cuidado que respeita a singularidade de cada história.
+        </p>
+        <ul class="about__facts" data-reveal>
+          <li><strong>+10</strong><span>anos de prática clínica</span></li>
+          <li><strong>3</strong><span>fases da vida atendidas</span></li>
+          <li><strong>100%</strong><span>sigilo e acolhimento</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ Abordagens ░░ -->
+  <section class="approaches" id="abordagens">
+    <span class="section-num section-num--light" data-reveal>02</span>
+    <h2 class="section-title section-title--center" data-reveal>Como eu posso ajudar</h2>
+    <p class="section-sub" data-reveal>Três frentes de trabalho que se completam.</p>
+
+    <div class="cards">
+      <article class="card" data-reveal>
+        <span class="card__index">i</span>
+        <h3>Psicanálise Clínica</h3>
+        <p>Um espaço de fala livre, semanal, onde sintomas, repetições e angústias
+           ganham sentido. Para quem deseja se conhecer e mudar de dentro para fora.</p>
+        <span class="card__rule"></span>
+      </article>
+
+      <article class="card card--accent" data-reveal>
+        <span class="card__index">ii</span>
+        <h3>Neuropsicologia</h3>
+        <p>Investigação das funções cognitivas — atenção, memória, raciocínio —
+           para compreender dificuldades e orientar tratamentos e estudos.</p>
+        <span class="card__rule"></span>
+      </article>
+
+      <article class="card" data-reveal>
+        <span class="card__index">iii</span>
+        <h3>Avaliação Neuropsicológica</h3>
+        <p>Processo estruturado com testes e devolutiva detalhada. Apoia diagnósticos
+           de TEA, TDAH e outras questões, do laudo à conduta.</p>
+        <span class="card__rule"></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ░░ Avaliação Neuropsicológica (detalhe) ░░ -->
+  <section class="assess" id="avaliacao">
+    <svg class="assess__couch" viewBox="0 0 600 260" aria-hidden="true"><use href="#diva"/></svg>
+    <span class="section-num" data-reveal>03</span>
+
+    <div class="assess__head">
+      <h2 class="section-title" data-reveal>Avaliação<br>Neuropsicológica</h2>
+      <p class="assess__ages" data-reveal>
+        <span>Crianças</span><i>·</i><span>Adultos</span><i>·</i><span>Idosos</span>
+      </p>
+    </div>
+
+    <p class="assess__intro" data-reveal>
+      A avaliação mapeia, com instrumentos validados, como o cérebro e a mente funcionam
+      no dia a dia. O que investigamos:
+    </p>
+
+    <ul class="assess__list">
+      <li data-reveal><span class="assess__n">01</span> Inteligência</li>
+      <li data-reveal><span class="assess__n">02</span> TEA</li>
+      <li data-reveal><span class="assess__n">03</span> TDA-H</li>
+      <li data-reveal><span class="assess__n">04</span> Funções executivas</li>
+      <li data-reveal><span class="assess__n">05</span> Emocionais</li>
+      <li data-reveal><span class="assess__n">06</span> Atenção</li>
+      <li data-reveal><span class="assess__n">07</span> Memória</li>
+      <li data-reveal><span class="assess__n">08</span> Personalidade</li>
+    </ul>
+  </section>
+
+  <!-- ░░ Citação ░░ -->
+  <section class="quote">
+    <p class="quote__mark" aria-hidden="true">“</p>
+    <blockquote class="quote__text" data-reveal>
+      Onde havia silêncio e dor, criamos palavra e caminho.
+    </blockquote>
+    <p class="quote__by" data-reveal>— Patrícya Assunção</p>
+  </section>
+
+  <!-- ░░ Contato ░░ -->
+  <section class="contact" id="contato">
+    <span class="section-num section-num--light" data-reveal>04</span>
+    <div class="contact__grid">
+      <div class="contact__intro">
+        <h2 class="section-title" data-reveal>Vamos<br><span class="pinyon">conversar?</span></h2>
+        <p data-reveal>
+          O primeiro passo é o mais importante. Agende uma conversa inicial e
+          encontre um espaço seguro para recomeçar.
+        </p>
+      </div>
+
+      <div class="contact__cards">
+        <!-- ATENÇÃO: confirme o número completo do WhatsApp antes de publicar -->
+        <a href="https://wa.me/554198061344" target="_blank" rel="noopener" class="contact-card" data-reveal>
+          <span class="contact-card__icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/><path d="M8.5 7.5c.3 0 .6.1.8.6l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.2.2-.2.4-.1.6.4.8 1.4 1.8 2.3 2.3.2.1.4.1.6-.1l.6-.6c.2-.2.4-.2.7-.1l1.6.7c.4.2.5.5.5.8 0 1-.8 2-2 2-2.4 0-6.4-4-6.4-6.4 0-1.2 1-2 2-2Z"/></svg>
+          </span>
+          <span class="contact-card__meta">
+            <small>WhatsApp · ligações</small>
+            <strong>(41) 9806-1344</strong>
+          </span>
+          <svg class="contact-card__go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+
+        <a href="https://www.instagram.com/psi_patricyaassuncao" target="_blank" rel="noopener" class="contact-card" data-reveal>
+          <span class="contact-card__icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="contact-card__meta">
+            <small>Instagram</small>
+            <strong>@psi_patricyaassuncao</strong>
+          </span>
+          <svg class="contact-card__go" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ░░ Footer ░░ -->
+<footer class="footer">
+  <div class="footer__top">
+    <span class="footer__brand pinyon">Patrícya Assunção</span>
+    <p class="footer__role">Psicóloga Clínica · Psicanálise · Neuropsicologia</p>
+  </div>
+  <div class="footer__bottom">
+    <span>CRP 08/22999</span>
+    <span>Curitiba — atendimento presencial e online</span>
+    <span>© <span id="year"></span> Patrícya Assunção</span>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/554198061344" target="_blank" rel="noopener" class="float-wa" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/><path d="M8.5 7.5c.3 0 .6.1.8.6l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.2.2-.2.4-.1.6.4.8 1.4 1.8 2.3 2.3.2.1.4.1.6-.1l.6-.6c.2-.2.4-.2.7-.1l1.6.7c.4.2.5.5.5.8 0 1-.8 2-2 2-2.4 0-6.4-4-6.4-6.4 0-1.2 1-2 2-2Z"/></svg>
+</a>
+
+<!-- ░░ SVG defs: o divã (chaise psicanalítica) ░░ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="diva">
+      <!-- backrest / headrest -->
+      <path d="M70 150 Q70 70 150 70 L210 70 Q230 70 230 95 L230 150"
+            stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <!-- seat top -->
+      <path d="M70 150 Q70 132 92 132 L520 132 Q545 132 545 156 L545 168"
+            stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <!-- bolster pillow -->
+      <ellipse cx="120" cy="108" rx="42" ry="20" stroke="currentColor" stroke-width="6" fill="none"/>
+      <!-- seat base / skirt -->
+      <path d="M58 168 L552 168" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      <path d="M58 152 Q58 168 74 168 L74 152" stroke="currentColor" stroke-width="6" fill="none"/>
+      <!-- tufting buttons -->
+      <circle cx="260" cy="150" r="3.2" fill="currentColor"/>
+      <circle cx="330" cy="150" r="3.2" fill="currentColor"/>
+      <circle cx="400" cy="150" r="3.2" fill="currentColor"/>
+      <circle cx="470" cy="150" r="3.2" fill="currentColor"/>
+      <!-- turned legs -->
+      <path d="M96 168 L88 210 M104 168 L112 210" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      <path d="M512 168 L506 206 M520 168 L526 206" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
